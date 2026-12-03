@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JETEI Terrace</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+
+<!-- Navbar -->
+<header class="navbar">
+    <div class="wadah">
+        <a class="logo" href="index.html">
+            <img src="assets/logo teras jti.jpg" alt="Logo Cafe">
+            <span>TERAS JTI</span>
+        </a>
+
+        <button class="hamburger" id="tombol-menu" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="menu-nav">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav id="menu-nav">
+            <a href="#promo">Promo</a>
+            <a href="#menu">Menu</a>
+            <a href="#tentang">Tentang kami</a>
+            <a href="#informasi">Informasi</a>
+        </nav>
+    </div>
+</header>
+
+
+<!-- Hero -->
+<section class="hero">
+    <div class="wadah">
+
+        <div>
+            <p class="sambutan">Selamat datang di website</p>
+            <h1>TERAS JTI</h1>
+
+            <p class="slogan">
+                Makan, minum dan nongkrong santai
+                <span>pesan tanpa berdiri depan kasir.</span>
+            </p>
+
+            <p class="alamat">
+                Jl. Mastrip, Krajan Timur, Sumbersari, Kec. Sumbersari, Kabupaten Jember, (Belakang Gedung jurusan Teknologi
+                Informasi Politeknik Negeri Jember)
+            </p>
+
+            <a class="tombol putih" href="#menu">Lihat Daftar Menu</a>
+        </div>
+
+    </div>
+</section>
+
+
+<main class="wadah">
+
+    <div class="promo-baris">
+
+        <!-- Promo -->
+        <section id="promo">
+            <h2>Promo yang tersedia</h2>
+
+            <div class="promo hijau promo-foto-kanan">
+
+                <div class="promo-isi">
+                    <span>Promo 1</span>
+                    <h3>Matcha Berry</h3>
+                    <div class="harga-promo">
+                        <s>Rp 16.000</s>
+                        <strong>Rp 13.000</strong>
+                    </div>
+                    <p>Diskon menu baru, berlaku selama bulan Februari.</p>
+                    <a class="tombol putih" href="menu.html">Pesan Sekarang</a>
+                </div>
+
+                <img src="assets/matchaberry.jpg" class="promo-foto" alt="Matcha Berry">
+
+            </div>
+        </section>
+
+    </div>
+
+
+    <!-- Menu -->
+    <section id="menu">
+        <h2>Menu</h2>
+
+        <div class="grid-4">
+
+            <div class="menu">
+                <img src="assets/milkyberry.jpg" class="foto" alt="Milky Berry">
+                <h3>Milky Berry</h3>
+                <p class="harga">Rp 15.000</p>
+                <a class="tombol" href="menu.html" data-nama="Milky Berry" data-harga="15000">Pesan</a>
+            </div>
+
+            <div class="menu">
+                <img src="assets/matcha,jpg.webp" class="foto" alt="Matcha">
+                <h3>Matcha</h3>
+                <p class="harga">Rp 16.000</p>
+                <a class="tombol" href="menu.html" data-nama="Matcha" data-harga="16000">Pesan</a>
+            </div>
+
+            <div class="menu">
+                <img src="assets/nasi katsu.jpg" class="foto" alt="Nasi Katsu">
+                <h3>Nasi Katsu</h3>
+                <p class="harga">Rp 17.000</p>
+                <a class="tombol" href="menu.html" data-nama="Nasi Katsu" data-harga="17000">Pesan</a>
+            </div>
+
+            <div class="menu">
+                <img src="assets/nasi telur sambal.jpg" class="foto" alt="Nasi Telur Sambal">
+                <h3>Nasi Telor Sambal</h3>
+                <p class="harga">Rp 10.000</p>
+                <a class="tombol" href="menu.html" data-nama="Nasi Telur Sambal" data-harga="10000">Pesan</a>
+            </div>
+
+            <div class="menu-lainnya">
+                <a class="tombol" href="menu.html">Menu lainnya</a>
+            </div>
+
+        </div>
+    </section>
+
+
+<!-- Cara Memesan -->
+    <section id="cara-pesan">
+        <h2>Cara memesan</h2>
+
+        <div class="grid-3">
+
+            <div class="langkah">
+                <div class="nomor">1</div>
+                <div>
+                    <h3>Buka daftar menu</h3>
+                    <p>
+                        Klik tombol <strong>Menu</strong> atau <strong>Pesan Sekarang</strong> untuk melihat semua makanan dan minuman yang tersedia.
+                    </p>
+                </div>
+            </div>
+
+            <div class="langkah">
+                <div class="nomor">2</div>
+                <div>
+                    <h3>Tambah ke keranjang</h3>
+                    <p>
+                        Tekan tombol <strong>+ Tambah</strong> pada menu yang diinginkan. Item akan masuk ke keranjang otomatis dan tetap tersimpan saat pindah halaman.
+                    </p>
+                </div>
+            </div>
+
+            <div class="langkah">
+                <div class="nomor">3</div>
+                <div>
+                    <h3>Lihat pesanan</h3>
+                    <p>
+                        Buka <strong>Pesanan Saya</strong> untuk memeriksa daftar menu, jumlah, dan total biaya sebelum dikirim.
+                    </p>
+                </div>
+            </div>
+
+            <div class="langkah">
+                <div class="nomor">4</div>
+                <div>
+                    <h3>Isi data pemesan</h3>
+                    <p>
+                        Masukkan nama pemesan dan catatan tambahan (opsional), lalu tekan <strong>Kirim Pesanan</strong> untuk mendapatkan nomor antrian dan QR code.
+                    </p>
+                </div>
+            </div>
+
+            <div class="langkah">
+                <div class="nomor">5</div>
+                <div>
+                    <h3>Bayar di kasir</h3>
+                    <p>
+                        Tunjukkan QR code kepada kasir untuk di-scan. Lakukan pembayaran sesuai nominal yang tercantum di struk.
+                    </p>
+                </div>
+            </div>
+
+            <div class="langkah">
+                <div class="nomor">6</div>
+                <div>
+                    <h3>Ambil pesanan</h3>
+                    <p>
+                        Tunggu nomor antrian dipanggil, lalu ambil pesanan di counter TERAS JTI.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+<!-- Tentang Kami -->
+    <section id="tentang">
+        <div class="tentang">
+
+            <img src="assets/tentangkami.jpeg" class="tentang-foto" alt="Suasana TERAS JTI">
+
+            <div class="tentang-teks">
+                <h2>Tentang kami</h2>
+
+                <p>
+                    TERAS JTI adalah kafe di belakang Gedung Jurusan Teknologi Informasi,
+                    Politeknik Negeri Jember. Kami menyediakan kopi, makanan, dan tempat nongkrong yang nyaman.
+                    Kami juga menawarkan menu yang sangat banyak.
+                </p>
+
+                <ul class="tentang-poin">
+                    <li>Nongkrong santai</li>
+                    <li>Senin – Sabtu</li>
+                    <li>Pukul 08.00 – 17.00</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+
+<!-- Fasilitas -->
+    <section id="fasilitas">
+        <h2>Fasilitas</h2>
+
+        <div class="grid-3">
+
+            <div class="fasilitas">
+                <div class="ikon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M5 12.55a11 11 0 0 1 14.08 0"></path>
+                        <path d="M1.42 9a16 16 0 0 1 21.16 0"></path>
+                        <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
+                        <line x1="12" y1="20" x2="12.01" y2="20"></line>
+                    </svg>
+                </div>
+                <h3>WiFi</h3>
+            </div>
+
+            <div class="fasilitas">
+                <div class="ikon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                    </svg>
+                </div>
+                <h3>Colokan listrik</h3>
+            </div>
+
+            <div class="fasilitas">
+                <div class="ikon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path>
+                    </svg>
+                </div>
+                <h3>Ruangan ber-AC</h3>
+            </div>
+
+        </div>
+    </section>
+
+
+<!-- Ajakan -->
+    <section class="ajakan">
+        <div>
+            <h2>Siap pesan? Mulai dari TERAS JTI.</h2>
+            <p>Tanpa antre, tanpa ribet. Pesan dari mana saja.</p>
+        </div>
+
+        <a class="tombol putih" href="menu.html">Mulai Pesan</a>
+    </section>
+
+
+    <!-- Informasi -->
+    <section class="info" id="informasi">
+
+        <div>
+            <small>Alamat</small>
+            <strong>
+                (Belakang Gedung jurusan Teknologi Informasi
+                Politeknik Negeri Jember)
+            </strong>
+            <a class="ig maps" href="https://maps.app.goo.gl/r4xhAtAKATAca3sR7" target="_blank" rel="noopener" aria-label="Lihat lokasi TERAS JTI di Google Maps">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Lihat Maps</span>
+            </a>
+        </div>
+
+        <div>
+            <small>Senin – Sabtu</small>
+            <strong>08.00 – 17.00</strong>
+        </div>
+
+        <div>
+            <small>Kontak</small>
+            <strong>
+                <a class="ig" href="https://instagram.com/terasjti" target="_blank" rel="noopener" aria-label="Instagram TERAS JTI">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                    <span>@terasjti</span>
+                </a>
+            </strong>
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- Footer -->
+<footer>
+    <div class="wadah footer-isi">
+
+        <div class="footer-merek">
+            <a class="logo" href="index.html">
+                <img src="assets/logo teras jti.jpg" alt="Logo Cafe">
+                <span>TERAS JTI</span>
+            </a>
+        </div>
+
+        <div class="footer-kolom">
+            <h3>Jelajahi</h3>
+            <ul>
+                <li><a href="#promo">Promo</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#tentang">Tentang kami</a></li>
+                <li><a href="menu.html">Daftar menu lengkap</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-kolom">
+            <h3>Kunjungi kami</h3>
+            <ul>
+                <li><a href="https://maps.app.goo.gl/YLwf8qggEULTMuG77">Jl. Mastrip, Krajan Timur, Sumbersari, Kabupaten Jember (Belakang Gedung Jurusan Teknologi Informasi, Politeknik Negeri Jember)</a></li>
+                <li>Buka Senin – Sabtu (08.00 – 17.00)</li>
+                <li>
+                    <a class="ig" href="https://instagram.com/terasjti" target="_blank" rel="noopener" aria-label="Instagram TERAS JTI">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                        <span>@terasjti</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="ig" href="https://wa.me/6287753974845" target="_blank" rel="noopener" aria-label="Chat WhatsApp TERAS JTI">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path>
+                        </svg>
+                        <span>WhatsApp</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="footer-bawah">
+        <div class="wadah">
+            <span>© 2026 TERAS JTI - CtrlC CtrlV Team</span>
+        </div>
+    </div>
+</footer>
+
+<script src="js/app.js?v=4"></script>
+
+</body>
+</html>
